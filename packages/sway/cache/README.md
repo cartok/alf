@@ -1,0 +1,1 @@
+**Contributions:** Please work in [`alf`](https://github.com/cartok/alf) or [`alf-sway`](https://github.com/cartok/alf-sway); do not PR directly to this package. See [CONTRIBUTING.md](https://github.com/cartok/alf/blob/main/CONTRIBUTING.md) for full instructions.

@@ -1,0 +1,14 @@
+pkgname=alf-sway-navigate
+pkgver=1.0.0
+pkgrel=1
+pkgdesc="Navigation UI tools for Sway used in Arch Linux Foundry (alf)"
+arch=(x86_64)
+license=(MIT)
+depends=('alf-sway-cache')
+source=("alf-sway-navigate")
+sha256sums=('SKIP')
+
+package() {
+  install -Dm755 alf-sway-navigate "$pkgdir/usr/bin/alf-sway-navigate"
+  install -Dm644 alf-sway-navigate.service "$pkgdir/usr/lib/systemd/user/alf-sway-navigate.service"
+}

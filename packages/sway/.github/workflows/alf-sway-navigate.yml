@@ -1,0 +1,5 @@
+# TODO: Run `namcap` and `shellcheck`.
+#   From https://wiki.archlinux.org/title/PKGBUILD:
+#   > namcap
+#   > shellcheck --shell=bash --exclude=SC2034,SC2154,SC2164 PKGBUILD
+
